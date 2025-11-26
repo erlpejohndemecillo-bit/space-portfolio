@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="portfolio">
+    <h1>🌌 My Space Portfolio</h1>
+    <p>Click a project to see its description!</p>
+    <div class="projects">
+      <div class="project-card" onclick="openModal('modal1')">
+        <img src="https://via.placeholder.com/250x150" alt="Project 1">
+        <h3>Project 1</h3>
+      </div>
+      <div class="project-card" onclick="openModal('modal2')">
+        <img src="https://via.placeholder.com/250x150" alt="Project 2">
+        <h3>Project 2</h3>
+      </div>
+      <div class="project-card" onclick="openModal('modal3')">
+        <img src="https://via.placeholder.com/250x150" alt="Project 3">
+        <h3>Project 3</h3>
+      </div>
+    </div>
+    <button onclick="backToLogin()" class="back-btn">⬅ Back to Login</button>
+  </div>
+
+  <!-- Modal 1 -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal1')">&times;</span>
+      <h2>Project 1</h2>
+      <p>This is a description of Project 1. It’s a cool space-themed project!</p>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div id="modal2" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal2')">&times;</span>
+      <h2>Project 2</h2>
+      <p>This is a description of Project 2. Even cooler than Project 1!</p>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div id="modal3" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal3')">&times;</span>
+      <h2>Project 3</h2>
+      <p>This is a description of Project 3. The most cosmic project of all!</p>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) {
+      const modal = document.getElementById(id);
+      modal.style.display = "flex";
+      modal.classList.add("show-modal");
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.remove("show-modal");
+      setTimeout(() => { modal.style.display = "none"; }, 300); // wait for fade-out
+    }
+
+    function backToLogin() {
+      window.location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    background: url('360_F_352761190_l6AWmiGZuQ0hvY0pyNKLekjpP5PuuMmV.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(46, 20, 20);
+}
+
+
+}
+
+.container {
+    width: 350px;
+    padding: 30px;
+    background: rgba(0, 0, 30, 0.7);
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 0 0 10px #00f, 0 0 20px #0ff;
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+input::placeholder {
+    color: #ccc;
+}
+
+input:focus {
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 0 10px #0ff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #0ff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00f;
+    color: #fff;
+    box-shadow: 0 0 20px #0ff;
+}
+
+#error {
+    margin-top: 10px;
+    color: #ff6b6b;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-50px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+.portfolio {
+    min-height: 100vh;
+    background: url('https://images.unsplash.com/photo-1587614382346-4e0b2f0c2ed3?fit=crop&w=1950&q=80') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.portfolio h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #00f;
+}
+
+.portfolio p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+    text-shadow: 0 0 5px #0ff;
+}
+
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.project-card {
+    background: rgba(0, 0, 30, 0.7);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #0ff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 250px;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    margin: 0;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #0ff, 0 0 50px #00f;
+}
+
+.description {
+    display: none;
+    margin-top: 10px;
+    color: #0ff;
+    font-size: 0.95em;
+    text-shadow: 0 0 5px #0ff;
+}
+/* Modal Background */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 30, 0.9);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Show Modal */
+.modal.show-modal {
+  opacity: 1;
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #001a33;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 500px;
+  width: 90%;
+  color: #0ff;
+  box-shadow: 0 0 30px #0ff;
+  text-align: center;
+  transform: translateY(-50px);
+  transition: transform 0.3s ease;
+}
+
+.modal.show-modal .modal-content {
+  transform: translateY(0);
+}
+
+/* Close Button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #0ff;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #00f;
+}
+
+/* Back to Login Button */
+.back-btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #0ff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #00f;
+  color: #fff;
+  box-shadow: 0 0 20px #0ff;
+}
